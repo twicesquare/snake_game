@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>贪吃蛇 <small>Snake Game</small></h1>
+        <div class="score-board">
+            <p>分数 Score: <span id="score">0</span></p>
+            <p>最高分 Best: <span id="high-score">0</span></p>
+        </div>
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="overlay" class="overlay">
+                <div id="start-screen" class="screen">
+                    <h2>准备好了吗？ Ready?</h2>
+                    <button id="start-btn">开始游戏 Start</button>
+                </div>
+                <div id="game-over-screen" class="screen hidden">
+                    <h2>游戏结束 Game Over</h2>
+                    <p>最终分数 Final Score: <span id="final-score">0</span></p>
+                    <button id="restart-btn">重新开始 Restart</button>
+                </div>
+            </div>
+        </div>
+        <div class="controls-info">
+            <p id="pc-controls">使用方向键控制移动 Use Arrow Keys to move</p>
+            <p id="mobile-controls" class="hidden">上下左右滑动控制移动 Swipe to move</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
