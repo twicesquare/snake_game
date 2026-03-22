@@ -14,10 +14,10 @@
 ## 🛠️ 技术栈
 - **引擎**: HTML5 Canvas / 原生 JavaScript
 - **样式**: CSS3 Flexbox & Grid
-- **部署**: [Vercel](https://snake-game-6xgx1nltv-twicesquares-projects.vercel.app)
+- **部署**: [Vercel](https://snakegame.1551683141.workers.dev/)
 
 ## 🎮 开始游戏
-1. 访问 [在线演示](https://snake-game-6xgx1nltv-twicesquares-projects.vercel.app)。
+1. 访问 [在线演示](https://snakegame.1551683141.workers.dev/)。
 2. 点击 **开始游戏**。
 3. 使用 **方向键** 控制蛇的移动。
 4. 别撞墙，也别撞到你自己！
