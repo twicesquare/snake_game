@@ -14,10 +14,10 @@ A modern, sleek, and minimalist Snake game built with Pure JavaScript and HTML5 
 ## 🛠️ Tech Stack
 - **Engine**: HTML5 Canvas / Vanilla JavaScript
 - **Style**: CSS3 Flexbox & Grid
-- **Deployment**: [Vercel](https://vercel.com)
+- **Deployment**: [Vercel](https://snake-game-6xgx1nltv-twicesquares-projects.vercel.app)
 
 ## 🎮 How to Play
-1. Open the [Live Demo](YOUR_VERCEL_URL_HERE).
+1. Open the [Live Demo](https://snake-game-6xgx1nltv-twicesquares-projects.vercel.app).
 2. Click **Start Game**.
 3. Use **Arrow Keys** to control the snake.
 4. Don't hit the walls or yourself!
